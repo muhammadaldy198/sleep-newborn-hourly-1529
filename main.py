@@ -1,6 +1,7 @@
 """Write a one-line wallet horoscope to the output file."""
 
 from pathlib import Path
+# Path handling keeps the output location explicit and portable.
 
 LINE = "Next week, Mercury enters your seed phrase; you'll screenshot it, call that backup, and sleep like a newborn: hourly."
 
